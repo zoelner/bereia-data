@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "tables": {
+    "canonicalVerses": {
+      "file": "canonical_verses.jsonl",
+      "count": 31218
+    },
+    "verseTexts": {
+      "dir": "verse_texts",
+      "count": 93646,
+      "byTranslation": {
+        "KJV": 31218,
+        "BLIVRE": 31217,
+        "WEB": 31211
+      }
+    },
+    "originalWords": {
+      "dir": "original_words",
+      "count": 447734
+    },
+    "strongs": {
+      "file": "strongs.jsonl",
+      "count": 14298,
+      "byLanguage": {
+        "hebrew": 8674,
+        "greek": 5624
+      }
+    },
+    "edges": {
+      "file": "edges.jsonl",
+      "count": 614208,
+      "kind": "tsk"
+    }
+  },
+  "sources": {
+    "eng-kjv": {
+      "kind": "single",
+      "path": "eng-kjv/eng-kjv_usfx.zip",
+      "sha256": "963a396715201ea60df7912f152b1ca67e9c77b7349a9030fbc4c2fe76e23dd1"
+    },
+    "eng-web": {
+      "kind": "single",
+      "path": "eng-web/engwebp_usfx.zip",
+      "sha256": "f751bc6a4663829c4912c190586d919cfad4eb38af27218cee9a85658fcf18e0"
+    },
+    "por-biblialivre": {
+      "kind": "single",
+      "path": "por-biblialivre/porbr2018_usfx.zip",
+      "sha256": "71ff5f1a2e464e8c0351a26172d6be5c7c3d4110aed318486d539c588ddcf859"
+    },
+    "stepbible-tvtms": {
+      "kind": "single",
+      "path": "stepbible-tvtms/TVTMS.txt",
+      "sha256": "8851a8b5a2575b2be9cc6a1bb57284c91c610154a7a259397fbfaffe37db796a"
+    },
+    "stepbible-tahot": {
+      "kind": "files",
+      "files": [
+        {
+          "path": "stepbible-tahot/TAHOT_Gen-Deu.txt",
+          "sha256": "e9b8546ee48fe0bfc57c3b70f5f40e98d96580e803526d19026224e31753368b"
+        },
+        {
+          "path": "stepbible-tahot/TAHOT_Isa-Mal.txt",
+          "sha256": "f3ded203d2a74d6368932c97ae550d1d0754b271af491dc0dedf36fe3ba0bcc5"
+        },
+        {
+          "path": "stepbible-tahot/TAHOT_Job-Sng.txt",
+          "sha256": "84e118a97e5725e3847cdfdd593873513021c790c63cc91a0d41fca2b5db2ed5"
+        },
+        {
+          "path": "stepbible-tahot/TAHOT_Jos-Est.txt",
+          "sha256": "195fee1dc3653bab33701f170734eb894ed647c10cd08cc61749375fe8b73775"
+        }
+      ]
+    },
+    "stepbible-tagnt": {
+      "kind": "files",
+      "files": [
+        {
+          "path": "stepbible-tagnt/TAGNT_Act-Rev.txt",
+          "sha256": "524e32375361e6d3fa2f7ef00b87605fdc4317a762f395651a05fdc31ad031b7"
+        },
+        {
+          "path": "stepbible-tagnt/TAGNT_Mat-Jhn.txt",
+          "sha256": "ab8eaaeb68e17a1dcfa34e1e9350358f22f03bc2a97244d848750ad81044bc8e"
+        }
+      ]
+    },
+    "strongs": {
+      "kind": "files",
+      "files": [
+        {
+          "path": "strongs/StrongHebrewG.xml",
+          "sha256": "1f9659ea208f4c498843a0280dacb1448627c33ca77712642d8705793ab66061"
+        },
+        {
+          "path": "strongs/strongsgreek.xml",
+          "sha256": "df928f01b37632f8af9f16289ce58d10b958014cb5dbd1e1ea715a8d311a0625"
+        }
+      ]
+    },
+    "openbible-xrefs": {
+      "kind": "single",
+      "path": "openbible-xrefs/cross-references.zip",
+      "sha256": "9beb9c3eac58c9709f9a53861e9d42317d7b98da74e827c5e7090719294ed831"
+    }
+  }
+}
